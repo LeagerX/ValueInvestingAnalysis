@@ -39,18 +39,18 @@
 macOS / Linux 安装示例（Claude Code）：
 
 ```bash
-git clone https://github.com/Leager-zju/ValueInvestingAnalysis.git \
+git clone https://github.com/LeagerX/ValueInvestingAnalysis.git \
   ~/.claude/skills/value-investing-analysis
 ```
 
 Windows PowerShell 示例：
 
 ```powershell
-git clone https://github.com/Leager-zju/ValueInvestingAnalysis.git `
+git clone https://github.com/LeagerX/ValueInvestingAnalysis.git `
   "$HOME\.claude\skills\value-investing-analysis"
 ```
 
-也可使用社区 CLI（`npx skills add Leager-zju/ValueInvestingAnalysis`），它会把技能放进检测到的客户端目录；不同版本对「仓库根目录即技能目录」的识别略有差异，失败时改用上面的 `git clone`。
+也可使用社区 CLI（`npx skills add LeagerX/ValueInvestingAnalysis`），它会把技能放进检测到的客户端目录；不同版本对「仓库根目录即技能目录」的识别略有差异，失败时改用上面的 `git clone`。
 
 ## 3. 数据目录
 

@@ -4,7 +4,7 @@ description: 以基本面为核心，按价值来源选择估值方法与压力�
 license: MIT
 compatibility: Requires Python 3.9+ (standard library only), a market-data source (structured quote/finance API or web search), and an Agent Skills-compatible client. See references/platform-adapters.md.
 metadata:
-  author: Leager-zju
+  author: LeagerX
   version: "2.2.0"
   category: finance
 ---

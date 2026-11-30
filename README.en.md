@@ -82,14 +82,14 @@ The **repository root is the skill folder**. The destination folder must be name
 macOS / Linux (Claude Code example):
 
 ```bash
-git clone https://github.com/Leager-zju/ValueInvestingAnalysis.git \
+git clone https://github.com/LeagerX/ValueInvestingAnalysis.git \
   ~/.claude/skills/value-investing-analysis
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/Leager-zju/ValueInvestingAnalysis.git `
+git clone https://github.com/LeagerX/ValueInvestingAnalysis.git `
   "$HOME\.claude\skills\value-investing-analysis"
 ```
 
@@ -219,7 +219,7 @@ The framework assumes a **holding period of 3+ years**. If the capital may be ne
 
 ## License
 
-[MIT](LICENSE) © 2026 Leager-zju — use, modify, and commercialize freely with attribution.
+[MIT](LICENSE) © 2026 LeagerX — use, modify, and commercialize freely with attribution.
 
 <div align="center">
 

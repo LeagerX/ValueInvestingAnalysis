@@ -80,14 +80,14 @@ flowchart LR
 macOS / Linux（以 Claude Code 为例）：
 
 ```bash
-git clone https://github.com/Leager-zju/ValueInvestingAnalysis.git \
+git clone https://github.com/LeagerX/ValueInvestingAnalysis.git \
   ~/.claude/skills/value-investing-analysis
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/Leager-zju/ValueInvestingAnalysis.git `
+git clone https://github.com/LeagerX/ValueInvestingAnalysis.git `
   "$HOME\.claude\skills\value-investing-analysis"
 ```
 
@@ -219,7 +219,7 @@ value-investing-analysis/
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 Leager-zju — 可自由使用、修改、商用，保留署名即可。
+[MIT](LICENSE) © 2026 LeagerX — 可自由使用、修改、商用，保留署名即可。
 
 <div align="center">
 
